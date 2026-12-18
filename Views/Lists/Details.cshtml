@@ -1,0 +1,9 @@
+@model listlab.Models.Product
+@{
+    ViewData["Title"] = Model.Name;
+}
+
+<h1>@Model.Name</h1>
+<p>@Model.Description</p>
+<p>@Model.Price EGP</p>
+<a asp-action="Index">Back to Products</a>
